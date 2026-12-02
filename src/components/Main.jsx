@@ -98,7 +98,7 @@ export function Main() {
 
       <section className="contact-banner section-shell">
         <p className="eyebrow">{copy.contactPrompt}</p>
-        <a href={`mailto:${profile.email}`}>
+        <a href={profile.github}>
           {copy.contactAction} <span aria-hidden="true">↗</span>
         </a>
       </section>

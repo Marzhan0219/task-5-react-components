@@ -1,9 +1,9 @@
 export const profile = {
-  name: 'Ruslan',
+  name: 'Erasyl',
   role: 'Student & aspiring developer',
   introduction:
     'I am learning web development and building my skills one project at a time.',
-  email: 'kuralbaevruslan@gmail.com',
+  github: 'https://github.com/nurmuhanerasyl45-max',
   location: 'Almaty, Kazakhstan',
 }
 
@@ -16,7 +16,7 @@ export const copy = {
   locationLabel: 'Based in',
   projectTechnologiesLabel: 'Technologies',
   contactPrompt: 'Have a question or an idea?',
-  contactAction: "Let's talk",
+  contactAction: 'View my GitHub profile',
 }
 
 export const navigation = [
