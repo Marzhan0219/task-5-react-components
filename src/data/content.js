@@ -10,7 +10,7 @@ export const profile = {
 export const copy = {
   homeLinkLabel: 'Return to home',
   navigationLabel: 'Main navigation',
-  contactLink: 'GitHub profile',
+  contactLink: 'View my GitHub profile',
   heroTitle: ['Building my', 'way forward.'],
   heroAction: 'Explore my work',
   locationLabel: 'Based in',
