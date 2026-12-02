@@ -4,7 +4,7 @@ export function Header() {
   return (
     <header className="site-header">
       <a className="wordmark" href="#home" aria-label={copy.homeLinkLabel}>
-        <span className="wordmark-mark">R</span>
+        <span className="wordmark-mark">{profile.name.charAt(0)}</span>
         <span>{profile.name}</span>
       </a>
       <nav className="site-nav" aria-label={copy.navigationLabel}>
@@ -14,7 +14,7 @@ export function Header() {
           </a>
         ))}
       </nav>
-      <a className="header-contact" href={`mailto:${profile.email}`}>
+      <a className="header-contact" href={profile.github}>
         {copy.contactLink} <span aria-hidden="true">↗</span>
       </a>
     </header>
