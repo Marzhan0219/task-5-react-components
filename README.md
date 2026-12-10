@@ -12,4 +12,4 @@ npm run dev
 npm run build
 ```
 
-Адрес сайта GitHub Pages: [task-5-react-components](https://nurmuhanerasyl45-max.github.io/task-5-react-components/).
+Адрес сайта GitHub Pages: [task-5-react-components](https://muhadev-dev.github.io/task-5-react-components/).
