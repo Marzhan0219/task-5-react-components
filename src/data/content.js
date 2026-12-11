@@ -1,9 +1,9 @@
 export const profile = {
-  name: 'Mukhtarhan',
+  name: '[ИМЯ]',
   role: 'Student & aspiring developer',
   introduction:
     'I am learning web development and building my skills one project at a time.',
-  github: 'https://github.com/Muhadev-dev',
+  github: 'https://github.com/Marzhan0219',
   location: 'Almaty, Kazakhstan',
 }
 
